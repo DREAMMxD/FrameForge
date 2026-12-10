@@ -1,0 +1,52 @@
+# ===== FrameForge: files that must NEVER go to GitHub =====
+
+# --- logins and secrets (anyone with these can log in as you) ---
+*cookies*.txt
+*cookies*.json
+cookies.sqlite
+.env
+.env.*
+*.pem
+*.key
+*.jks
+*.keystore
+keystore.properties
+secrets.*
+.frameforge_downloads.json
+frameforge_update.json
+
+# --- Android Studio / Gradle (contain your Windows username and folder paths) ---
+local.properties
+.idea/
+.gradle/
+build/
+captures/
+*.iml
+.cxx/
+*.apk
+*.aab
+
+# --- Python junk (compiled files remember the folder path of your PC) ---
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# --- your own videos, recordings and app output ---
+ScenepackOutput/
+FrameForgeDownloads/
+Output/
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.m4a
+*.wav
+*.aep
+*.prproj
+
+# --- Windows / editor noise ---
+Thumbs.db
+Desktop.ini
+.vscode/
